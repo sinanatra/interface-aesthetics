@@ -15,6 +15,10 @@ A doorknob tells the hand where to go. A button does the same on a screen. In [�
 
 A door does one thing, a computer can become anything. Lialina also observes how design reduces the computer to a single app per purpose (look at vibe coded websites). You don’t need a dating app, she says; you can even go on a date using Excel. Amelia Wattenberger notes that our interfaces have [lost their senses](https://wattenberger.com/thoughts/our-interfaces-have-lost-their-senses): we sculpt with our hands and scrutinise with our eyes, only to flatten everything into a simple tap on the glass.
 
+## Friction
+
+A good door is one you don't notice. Design calls this seamless, the computer that vanishes into everyday life as Mark Weiser imagined it in 1991. Matthew Chalmers argues for the opposite, [seamful design](https://www.dcs.gla.ac.uk/~matthew/papers/ubicomp2003HCISystems.pdf) (2003): the gaps in a wifi signal or in GPS coverage are useful once people can see them. Anna Cox and her colleagues propose [design frictions](https://discovery.ucl.ac.uk/id/eprint/1475258/1/Design%20Frictions_CHI2016LBW_v18.camera.ready.pdf) (2016), small obstacles that make us stop before acting on autopilot. Luna Maurer and Roel Wouters, who founded Studio Moniker, wrote [_Designing Friction_](https://designingfriction.com/) (2023): ‘The more friction there is, the more we engage and care.’
+
 ## The cursor as material
 
 Every gesture is recorded on a screen. Vilém Flusser interpreted gestures such as writing or making a phone call as expressions of freedom ([_Gestures_](https://www.upress.umn.edu/9780816691289/gestures/)); online, they are counted and can be used against us. Studio Moniker turns this perspective on its head: in [_Do Not Touch_](https://puckey.studio/projects/do-not-touch), thousands of cursors belonging to strangers move in unison, or they ask you for clicks inflate a [real balloon](https://studiomoniker.com/projects/puff-up-club) until it pops. [_Pointer Pointer_](https://pointerpointer.com/) responds to your cursor with a photo of someone pointing at that exact spot.

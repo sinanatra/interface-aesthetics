@@ -25,6 +25,7 @@ Almost everyone knows how to read and fill in a spreadsheet. Rows and columns pr
 ## Coming back
 
 Some places exist solely because people keep returning to them. [Webrings](https://emreed.net/LowTech_Directory) and the [Corners of the Internet Database](https://docs.google.com/spreadsheets/d/1TVxcOA-xuxOifbtFv23K-JTJziOEmCEiXtfmZPxK0-E/edit?gid=0#gid=0) link small sites chosen by people, not by an algorithm. On [_r/place_](https://en.wikipedia.org/wiki/R/place), a shared canvas became a territory: groups drew together and defended what they drew.
+In 2008 Moniker, called this [Conditional Design](https://conditionaldesign.org/manifesto/): you design the rules people play by, not the result. ‘The process is the product.’ 
 
 [![Alt Text as Poetry|small](https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIyOTUyMzE0My9vcmlnaW5hbF8zODJlNDlmYmJmZjhmYWQ2MzQwYmE2NDhiZDA2NmFhMC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE4MDAsImhlaWdodCI6MTgwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==?bc=0 "Alt Text as Poetry")](https://alt-text-as-poetry.net/)
 
