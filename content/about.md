@@ -22,7 +22,7 @@ The assignment is to be carried out individually or in small groups, in which yo
 For the assessment, you are expected to submit:
 
 1.  The project;
-2.  An individual critical essay (approximately 1,500 words, in Italian or English) analysing your proposal and the problem it addresses in the light of the course readings;
+2.  An individual critical essay (1,000/1,500 words, in Italian or English) analysing your proposal and the problem it addresses in the light of the course readings;
 3.  A discussion of the [readings](/readings).
 
 Assessment is based on the depth of your analysis, your consistency during revisions, the way in which you apply the course materials, and the extent to which your proposal is accessible, sustainable and reproducible.

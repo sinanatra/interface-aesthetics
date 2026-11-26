@@ -12,7 +12,7 @@ In 2026 [Women on Waves](https://www.womenonwaves.org/en/page/7875/abortion-key-
 ## Window or mirror
 
 A key safe works because most people walk past it without noticing it. Its invisibility is a design choice that affects those who are excluded. Most digital interfaces also aim to disappear, but in the eyes of everyone, including the people who use them. But can they really do that?
-Jay David Bolter and Diane Gromala define this phenomenon as the myth of transparency ([_Windows and Mirrors_](https://mitpress.mit.edu/9780262524490/windows-and-mirrors/), 2003): every window is also a mirror, showing us our actions and our place within the system. For [Alexander Galloway](https://attachments.are.na/963061/8e0eb86eca872c2388940db6d787c0ac.pdf?1491480957) (2012), ‘an interface is not a thing; an interface is always an effect. It is always a process or a translation’. According to [Johanna Drucker](https://attachments.are.na/23491749/923ae476dd101951b2b630d633621fea.pdf) (2011), an “intermediate” space as the mediating environment that creates the experience, a “critical zone that constitutes the user’s experience”’.
+Jay David Bolter and Diane Gromala define this phenomenon as the myth of transparency ([_Windows and Mirrors_](https://attachments.are.na/14188720/2ae2544a937186b3e0d100fcac915ee6.pdf?1638300206), 2003): every window is also a mirror, showing us our actions and our place within the system. For [Alexander Galloway](https://attachments.are.na/963061/8e0eb86eca872c2388940db6d787c0ac.pdf?1491480957) (2012), ‘an interface is not a thing; an interface is always an effect. It is always a process or a translation’. According to [Johanna Drucker](https://attachments.are.na/23491749/923ae476dd101951b2b630d633621fea.pdf) (2011), an “intermediate” space as the mediating environment that creates the experience, a “critical zone that constitutes the user’s experience”’.
 
 ## The shape of the interface
 
@@ -22,4 +22,4 @@ When computers then entered our homes, these new ways of interacting had to be e
 <br>
 
 _TLDR:_ An interface is a relation between people, and it doesn’t need a screen.
-_Reading:_ Jay David Bolter, Diane Gromala, [_Windows and Mirrors_](https://mitpress.mit.edu/9780262524490/windows-and-mirrors/), 2003
+_Reading:_ Jay David Bolter, Diane Gromala, [_Windows and Mirrors_](https://attachments.are.na/14188720/2ae2544a937186b3e0d100fcac915ee6.pdf?1638300206), 2003

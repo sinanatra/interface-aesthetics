@@ -6,7 +6,7 @@ A selection of core texts discussed during the lessons and required for the exam
 
 - Vinzenz Aubry, [‘In Defense of No Image’](https://vinzenzaubry.com/text/in-defense-of-no-image), 2024
 - Franco Basaglia (ed.), _L’istituzione negata: Rapporto da un ospedale psichiatrico_, Einaudi, 1968
-- Jay David Bolter, Diane Gromala, [_Windows and Mirrors: Interaction Design, Digital Art, and the Myth of Transparency_](https://mitpress.mit.edu/9780262524490/windows-and-mirrors/), MIT Press, 2003
+- Jay David Bolter, Diane Gromala, [_Windows and Mirrors: Interaction Design, Digital Art, and the Myth of Transparency_](https://attachments.are.na/14188720/2ae2544a937186b3e0d100fcac915ee6.pdf?1638300206), MIT Press, 2003
 - Geoffrey C. Bowker, Susan Leigh Star, [_Sorting Things Out: Classification and Its Consequences_](https://attachments.are.na/49371746/f0556d23ff5e875693bb1a2fdcd1f448.pdf), MIT Press, 1999
 - Catherine D’Ignazio, Lauren F. Klein, [_Data Feminism_](https://attachments.are.na/46622501/5fdd11ff6d2ae5f54b41d42007e57271.pdf), MIT Press, 2020
 - Johanna Drucker, [‘Humanities Approaches to Interface Theory’](https://attachments.are.na/23491749/923ae476dd101951b2b630d633621fea.pdf), _Culture Machine_, vol. 12, 2011
