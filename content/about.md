@@ -1,5 +1,5 @@
-<!-- ## Accademia di Belle Arti di Bologna
-## Design della cura, 2nd year -->
+## Accademia di Belle Arti di Bologna
+## Design della cura, 2nd year
 
 <!-- >  \\ˈin-tər-ˌfās\\ -->
 > The place at which independent and often unrelated systems meet and act on or communicate with each other.
