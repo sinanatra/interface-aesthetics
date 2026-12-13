@@ -1,3 +1,4 @@
+<!-- en -->
 # Answers
 
 ## Why make something that can be generated in seconds?
@@ -23,3 +24,28 @@ With image generators, observes Vinzenz Aubry in [‘In Defense of No Image’](
 
 _TLDR:_ A generated answer drops its sources, a generated image points to nothing.
 _Reading:_ Vinzenz Aubry, [‘In Defense of No Image’](https://vinzenzaubry.com/text/in-defense-of-no-image), 2024
+
+<!-- it -->
+# Risposte
+
+## Perché fare qualcosa che si può generare in pochi secondi?
+
+> The visual is too loaded to be of any use.
+> Vinzenz Aubry, [‘In Defense of No Image’](https://vinzenzaubry.com/text/in-defense-of-no-image), 2024
+
+[![Un’immagine generata con l’IA di un F-35 abbattuto, pubblicata dall’agenzia Tasnim nel giugno 2025. Da Kate Crawford, Eating the Future|large](https://images-eflux.b-cdn.net/assets/a7ff4357-aa1a-41e6-8842-d57bc33777c2.jpg?&modified=2025-09-13T20:07:51.000Z "Un’immagine generata con l’IA di un F-35 abbattuto, pubblicata dall’agenzia Tasnim nel giugno 2025. Da Kate Crawford, Eating the Future")](https://www.e-flux.com/architecture/intensification/6782975/eating-the-future-the-metabolic-logic-of-ai-slop)
+
+Nel maggio 2024 Google ha iniziato a rispondere da solo alle ricerche, con un ‘AI Overview’ in cima ai risultati. Alla domanda su come evitare che il formaggio scivoli via dalla pizza, ha suggerito di [aggiungere colla al sugo](https://www.technologyreview.com/2024/05/31/1093019/why-are-googles-ai-overviews-results-so-bad/). Il consiglio veniva da una [battuta pubblicata su Reddit](https://www.reddit.com/r/Pizza/comments/1a19s0/my_cheese_slides_off_the_pizza_too_easily/) nel 2012. Anche la risposta di Google era una battuta, ma aveva perso il suo senso, che dipendeva dal contesto.
+
+## Nessuna fonte da mettere in dubbio
+
+Fino a qualche anno fa facevamo una ricerca e ottenevamo una lista di risultati. Ora scriviamo un prompt e otteniamo una sola risposta. Umberto Eco, in _Vertigine della lista_ (2009), vede la lista come un modo di conoscere che non pretende mai di essere completo. Una pagina di risultati mostra che c’è dell’altro e lascia (in parte) a noi la scelta.
+
+## Nessuna immagine
+
+Con i generatori di immagini, osserva Vinzenz Aubry in [‘In Defense of No Image’](https://vinzenzaubry.com/text/in-defense-of-no-image) (2024), il rapporto si ribalta: è il prompt, la descrizione, a rimandare all’immagine, non il contrario. Il suo titolo riprende [‘In Defense of the Poor Image’](https://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/) di Hito Steyerl (2009), che analizzava il significato mediatico delle immagini a bassa risoluzione. Per Aubry però un’immagine di per sé non rappresenta niente. Un’immagine generata non ha significato, a differenza della frase che l’ha generata. È la morte della rappresentazione. Se un’immagine si genera in un secondo, la domanda non è più come crearla, ma perché. Possiamo portare questa discussione più in là chiedendoci per chi dovremmo creare interfacce. Per gli esseri umani, o per i bot che le sanno leggere? Dalle [immagini operative](https://attachments.are.na/31584690/3cc6c06f7c9d8f8026c16511a17ca003.pdf?1729508663) di Parikka alle ‘interfacce operative’.
+
+<br>
+
+_TLDR:_ Una risposta generata perde le sue fonti, un’immagine generata non rimanda a niente.
+_Lettura:_ Vinzenz Aubry, [‘In Defense of No Image’](https://vinzenzaubry.com/text/in-defense-of-no-image), 2024

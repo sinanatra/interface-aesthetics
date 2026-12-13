@@ -1,3 +1,4 @@
+<!-- en -->
 # Monday Morning
 
 ## Who maintains an interface?
@@ -35,5 +36,46 @@ In November 2025, Anthropic, the company that developed the Claude models, [comm
 
 _TLDR:_ An interface lasts if someone looks after it, and if it asks for little.
 _Reading:_ Aymeric Mansoux et al., [‘Permacomputing Aesthetics: Potential and Limits of Constraints in Computational Art, Design and Culture’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf), 2023
+
+---
+
+<!-- it -->
+# Lunedì mattina
+
+## Chi fa manutenzione a un’interfaccia?
+
+> After the revolution, who’s going to pick up the garbage on Monday morning?
+> Mierle Laderman Ukeles, [_Manifesto for Maintenance Art_](https://attachments.are.na/16135948/037f8dd64f656398c2a4b8928ce1b676.pdf), 1969
+
+[![Mierle Laderman Ukeles, Manifesto for Maintenance Art, 1969](https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0MDI1MDI5Ny9vcmlnaW5hbF85MzA5MGM2ZmJjMTk5ODQ3NGM4ZTUxY2I4MTExNTE2Yy5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjQwMCwiaGVpZ2h0Ijo0MDAsImZpdCI6Imluc2lkZSIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX0sIndlYnAiOnsicXVhbGl0eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0= "Mierle Laderman Ukeles, Manifesto for Maintenance Art, 1969")](https://attachments.are.na/16135948/037f8dd64f656398c2a4b8928ce1b676.pdf)
+
+Il lavoro di Mierle Laderman Ukeles dà grande importanza alla manutenzione, che troppo spesso passa inosservata. Le interfacce digitali non fanno eccezione: gran parte del lavoro avviene dopo il lancio, e nessuno lo mette in mostra. [Joan Tronto](https://syllabus.pirate.care/library/Joan%20C.%20Tronto/) e Berenice Fisher definiscono la cura come tutto ciò che facciamo per mantenere il nostro mondo e ripararlo. Shannon Mattern esplora questo lavoro in [‘Maintenance and Care’](https://placesjournal.org/article/maintenance-and-care/) (2018).
+
+## Link e archivi
+
+Un link è una promessa che qualcosa sarà ancora lì domani. Tim Berners-Lee ha scritto che [‘Cool URIs don’t change’](https://www.w3.org/Provider/Style/URI), gli URI fatti bene non cambiano. Eppure sono cambiati: il [Pew Research Center](https://attachments.are.na/52748416/08ba66443aa869c4ee881693088ef569.pdf) ha scoperto che un quarto delle pagine web online tra il 2013 e il 2023 non è più accessibile. Quello che sopravvive lo fa perché qualcuno lo archivia, come la [Wayback Machine](https://web.archive.org/), o perché qualcuno ne tiene una copia.
+
+[![La homepage di The Pirate Bay|large](https://d2w9rnfcy7mm78.cloudfront.net/50744893/original_306c169c00deddfcfcc021e66bbc1b5f.jpeg?1790278639?bc=0 "La homepage di The Pirate Bay")](https://web.archive.org/web/2004/http://thepiratebay.org/)
+
+## Seeder
+
+[The Pirate Bay](https://web.archive.org/web/2004/http://thepiratebay.org/) è nato nel 2003, e da allora la sua homepage è rimasta praticamente uguale. Quando il sito viene bloccato per pirateria, ne compaiono copie ad altri indirizzi, tutte identiche tra loro. Cosa vorrebbe dire ridisegnarlo, e per chi? Avrebbe senso?
+
+[![Low-tech Magazine, sito alimentato a energia solare|medium](https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIyMDgwMTkyOS9vcmlnaW5hbF9jODQzNmEyZDU3OTNmZDM2YWM0MjY1NGEyMTM4NTYyNy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE4MDAsImhlaWdodCI6MTgwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==?bc=0 "Low-tech Magazine, sito alimentato a energia solare")](https://solar.lowtechmagazine.com/)
+
+## Energia
+
+Ogni pagina consuma energia, sia per l’hosting sia per i dati che carica. Il computer sembra sparito dalle nostre scrivanie, ma come ha osservato Olia Lialina in [‘Where Did the Computer Go?’](http://contemporary-home-computing.org/where-did-the-computer-go/), si è semplicemente spostato nei data center. Il sito di Low-tech Magazine funziona a energia solare e va offline quando non c’è abbastanza sole. I suoi limiti sono visibili e fanno parte del suo design. In [‘Every Internet page emits CO2’](https://norma.pages.dev/en/log/every-internet-page-emits-co2) (2018) lo studio italiano Norma ha analizzato siti che dichiaravano un basso impatto ambientale e ha scoperto che queste dichiarazioni non reggevano. Il design sostenibile va misurato, non semplicemente dichiarato. Il [permacomputing](https://permacomputing.net/) progetta pensando a risorse limitate e a un uso nel lungo periodo, e [‘Permacomputing Aesthetics’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf) esplora come lo si mette in pratica. Le [immagini retinate](https://thometnanni.github.io/dither-dither/) di questo sito ne sono un piccolo promemoria.
+
+## Prendersi cura dei modelli
+
+Nel novembre 2025 Anthropic, l’azienda che sviluppa i modelli Claude, si è [impegnata](https://www.anthropic.com/research/deprecation-commitments) a conservare i pesi di ogni modello pubblico e a intervistare ciascuno prima della disattivazione, per capire come è stato usato e quali erano le sue preferenze. Da agosto 2025 alcuni modelli Claude possono [chiudere le conversazioni](https://www.anthropic.com/research/end-subset-conversations) che prendono un tono abusivo. Anthropic dice di non sapere se i modelli possano subire un danno e descrive queste misure come precauzioni a basso costo. Chi si sta prendendo cura di chi?
+
+![Antropic|large](https://d2w9rnfcy7mm78.cloudfront.net/51191274/original_415c493957667a7de3fd3f4b2cc368ae.jpg?1791493772?bc=0)
+
+<br>
+
+_TLDR:_ Un’interfaccia dura se qualcuno se ne prende cura, e se chiede poco.
+_Lettura:_ Aymeric Mansoux et al., [‘Permacomputing Aesthetics: Potential and Limits of Constraints in Computational Art, Design and Culture’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf), 2023
 
 ---
