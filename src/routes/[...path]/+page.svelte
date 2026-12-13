@@ -11,7 +11,6 @@
   const absolute = (lang) => `${SITE_URL}/${lang}${data.rest}`;
   const script = `<script>location.replace(${JSON.stringify(base + "/")} + (${pick}) + ${JSON.stringify(data.rest)} + location.search + location.hash)<\/script>`;
 
-  // Client-side navigation to this page does not run the inline script.
   onMount(() => {
     const lang =
       navigator.languages
@@ -23,7 +22,7 @@
 
 <svelte:head>
   <title>{SITE}</title>
-  <meta name="robots" content="noindex" />
+  <!-- <meta name="robots" content="noindex" /> -->
   {#each LANGS as lang}
     <link rel="alternate" hreflang={lang} href={absolute(lang)} />
   {/each}
