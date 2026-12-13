@@ -63,7 +63,6 @@ function figure({ href, title, text, size }, link) {
   return `<figure role="img" aria-label="${alt}"${style}><dither-dither src="${href}"${cors}${ratio}></dither-dither>${caption}</figure>`;
 }
 
-// Internal links get the page's language: /readings → /it/readings.
 const markedFor = (lang) => new Marked({
   async: true,
   breaks: true,

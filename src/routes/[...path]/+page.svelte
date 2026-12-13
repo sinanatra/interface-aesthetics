@@ -6,7 +6,6 @@
 
   let { data } = $props();
 
-  // Runs as soon as the static page loads, before the app starts.
   const pick = `(navigator.languages || [navigator.language || ""]).map(function (l) { return String(l).slice(0, 2).toLowerCase(); }).filter(function (l) { return ${JSON.stringify(LANGS)}.indexOf(l) > -1; })[0] || ${JSON.stringify(FALLBACK_LANG)}`;
   const target = (lang) => `${base}/${lang}${data.rest}`;
   const absolute = (lang) => `${SITE_URL}/${lang}${data.rest}`;
@@ -31,9 +30,3 @@
   {@html script}
   <noscript><meta http-equiv="refresh" content="0; url={target(FALLBACK_LANG)}" /></noscript>
 </svelte:head>
-
-<noscript>
-  <p>
-    {#each LANGS as lang}<a href={target(lang)}>{lang.toUpperCase()}</a> {/each}
-  </p>
-</noscript>

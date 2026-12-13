@@ -20,7 +20,6 @@
   <meta property="og:description" content={data.page.description} />
   <meta property="og:url" content={href(data.page.lang)} />
   <meta property="og:image" content={data.page.cover} />
-  <meta property="og:locale" content={data.page.lang === "it" ? "it_IT" : "en_GB"} />
 </svelte:head>
 
 <article class={["md", data.home && "[&>h1:first-child]:hidden"]}>
