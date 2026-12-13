@@ -18,7 +18,7 @@ A door does one thing, a computer can become anything. Lialina also observes how
 
 ## Friction
 
-A good door is one you don't notice. Design calls this _seamless_, the computer that vanishes into everyday life as Mark Weiser imagined it in 1991. Matthew Chalmers argues for the opposite, [seamful design](https://www.dcs.gla.ac.uk/~matthew/papers/ubicomp2003HCISystems.pdf) (2003): the gaps in a wifi signal or in GPS coverage are useful once people can see them. Anna Cox and her colleagues propose [design frictions](https://discovery.ucl.ac.uk/id/eprint/1475258/1/Design%20Frictions_CHI2016LBW_v18.camera.ready.pdf) (2016), small obstacles that make us stop before acting on autopilot. Luna Maurer and Roel Wouters, who founded Studio Moniker, wrote [_Designing Friction_](https://designingfriction.com/) (2023): ‘The more friction there is, the more we engage and care.’
+Is a good door one you don't notice? Design calls this _seamless_, the computer that vanishes into everyday life as Mark Weiser imagined it in 1991. Matthew Chalmers argues for the opposite, [seamful design](https://www.dcs.gla.ac.uk/~matthew/papers/ubicomp2003HCISystems.pdf) (2003): the gaps in a wifi signal or in GPS coverage are useful once people can see them. Anna Cox and her colleagues propose [design frictions](https://discovery.ucl.ac.uk/id/eprint/1475258/1/Design%20Frictions_CHI2016LBW_v18.camera.ready.pdf) (2016), small obstacles that make us stop before acting on autopilot. Luna Maurer and Roel Wouters, who founded Studio Moniker, wrote [_Designing Friction_](https://designingfriction.com/) (2023): ‘The more friction there is, the more we engage and care.’
 
 ## The cursor as material
 
@@ -58,7 +58,7 @@ Una porta fa una cosa sola, un computer può diventare qualsiasi cosa. Lialina o
 
 ## Attrito
 
-Una buona porta è una porta che non noti. Il design la chiama _seamless_: il computer che sparisce nella vita quotidiana, come lo immaginava Mark Weiser nel 1991. Matthew Chalmers sostiene il contrario, il [seamful design](https://www.dcs.gla.ac.uk/~matthew/papers/ubicomp2003HCISystems.pdf) (2003): i buchi nel segnale wifi o nella copertura GPS diventano utili quando le persone li possono vedere. Anna Cox e i suoi colleghi propongono le [design frictions](https://discovery.ucl.ac.uk/id/eprint/1475258/1/Design%20Frictions_CHI2016LBW_v18.camera.ready.pdf) (2016), piccoli ostacoli che ci fanno fermare prima di agire col pilota automatico. Luna Maurer e Roel Wouters, che hanno fondato Studio Moniker, hanno scritto [_Designing Friction_](https://designingfriction.com/) (2023): ‘Più attrito c’è, più ci impegniamo e ci prendiamo cura.’
+Una buona porta è una porta che non noti? Il design la chiama _seamless_: il computer che sparisce nella vita quotidiana, come lo immaginava Mark Weiser nel 1991. Matthew Chalmers sostiene il contrario, il [seamful design](https://www.dcs.gla.ac.uk/~matthew/papers/ubicomp2003HCISystems.pdf) (2003): i buchi nel segnale wifi o nella copertura GPS diventano utili quando le persone li possono vedere. Anna Cox e i suoi colleghi propongono le [design frictions](https://discovery.ucl.ac.uk/id/eprint/1475258/1/Design%20Frictions_CHI2016LBW_v18.camera.ready.pdf) (2016), piccoli ostacoli che ci fanno fermare prima di agire col pilota automatico. Luna Maurer e Roel Wouters, che hanno fondato Studio Moniker, hanno scritto [_Designing Friction_](https://designingfriction.com/) (2023): ‘Più attrito c’è, più ci impegniamo e ci prendiamo cura.’
 
 ## Il cursore come materiale
 

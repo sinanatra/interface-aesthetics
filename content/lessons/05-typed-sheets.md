@@ -63,7 +63,7 @@ Galloway [insiste](https://attachments.are.na/31584665/3bd36dafd044ae2b48f36c38f
 
 ## Indicare
 
-Charles Sanders Peirce ha diviso i segni in tre categorie. Un’icona somiglia a ciò che raffigura; un simbolo lo rappresenta per convenzione; un indice è collegato a esso. Il fumo indica il fuoco; un’impronta indica che qualcuno è passato di lì. Partendo da qui, Dietmar Offenhuber e Orkan Telhan studiano la [visualizzazione indicale](https://doi.org/10.4324/9781315781129-31): rappresentazioni che non traducono i dati in una nuova forma ma rimandano alla cosa stessa. [_Cloud Studies_](https://forensic-architecture.org/investigation/cloudstudies) (2020) di Forensic Architecture legge le nuvole di fumo tossico come prove.
+Charles Sanders Peirce ha diviso i segni in tre categorie. Un’icona somiglia a ciò che raffigura; un simbolo lo rappresenta per convenzione; un indice è collegato a esso. Il fumo indica il fuoco; un’impronta indica che qualcuno è passato di lì. Partendo da qui, Dietmar Offenhuber e Orkan Telhan studiano la [indexical visualisation](https://doi.org/10.4324/9781315781129-31): rappresentazioni che non traducono i dati in una nuova forma ma rimandano alla cosa stessa. [_Cloud Studies_](https://forensic-architecture.org/investigation/cloudstudies) (2020) di Forensic Architecture legge le nuvole di fumo tossico come prove.
 
 ## Prove
 
