@@ -6,13 +6,13 @@
 > [_Merriam-Webster_](https://www.merriam-webster.com/dictionary/interface)
 
 _Interface:_ For [Johanna Drucker](https://attachments.are.na/23491749/923ae476dd101951b2b630d633621fea.pdf), an interface is a dynamic space of relations and a zone of affordances that provokes cognitive experience. Rather than serving as a neutral tool for completing tasks, it mediates what we read through how we read it.
-_Aesthetics:_ From the Greek _aisthesis_, what pertains to the senses. [Eyal Weizman and Matthew Fuller](https://attachments.are.na/43821297/84e2b77272ed574edb3e2889ce6d4cb2.pdf) split it in two: sensing, the capacity to register or be affected, which belongs to bodies, materials and machines alike; and sense-making, the capacity to turn what is registered into knowledge. Everything senses, but not everything makes sense.
+_Aesthetics:_ From the Greek _aisthesis_, what pertains to the senses. [Eyal Weizman and Matthew Fuller](https://attachments.are.na/43821297/84e2b77272ed574edb3e2889ce6d4cb2.pdf) split it in two: sensing, the capacity to register or be affected, which belongs to bodies, materials and machines alike; and sense-making, the capacity to turn what is registered into knowledge.
 
 ![A common mouse in 2006|medium](https://d2w9rnfcy7mm78.cloudfront.net/52825978/original_844bfc51af5191ae502332e54ecc79c8.png?1794828831?bc=0 "A common mouse in 2006")
 
 ## Method
 
-Each lesson involves examining a number of case studies, reading texts and analysing them critically.
+Each lesson involves examining a number of case studies, reading texts and analysing them critically as well, as developying prototypes.
 The texts published on the website are intended to stimulate discussion.
 
 ## Project & Assessment
