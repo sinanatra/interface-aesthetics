@@ -39,7 +39,7 @@ _TLDR:_ An interface tells you what to do but you don’t have to listen.
 _Reading:_ Olia Lialina, [‘Once Again, The Doorknob’](https://contemporary-home-computing.org/affordance/), 2018
 
 <!-- it -->
-# Maniglie
+# Doorknobs
 
 ## Che cosa ti fa fare un’interfaccia?
 

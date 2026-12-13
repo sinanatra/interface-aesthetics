@@ -19,7 +19,7 @@ _TLDR:_ The map is cropped around you, and it shows only what someone chose to c
 _Reading:_ Joost Grootens, [_Blind Maps and Blue Dots_](https://attachments.are.na/21440971/7197dd5f9f5cfd44a5234ccb51f1750d.pdf), 2020
 
 <!-- it -->
-# Pallini blu
+# Blue Dots
 
 ## Che cosa rende percepibile un’interfaccia, e a chi?
 

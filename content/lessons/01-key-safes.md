@@ -26,7 +26,7 @@ _TLDR:_ An interface is a relation between people, and it doesn’t need a scree
 _Reading:_ Jay David Bolter, Diane Gromala, [_Windows and Mirrors_](https://attachments.are.na/14188720/2ae2544a937186b3e0d100fcac915ee6.pdf?1638300206), 2003
 
 <!-- it -->
-# Cassette portachiavi
+# Key Safes
 
 ## Che cos’è un’interfaccia?
 

@@ -40,7 +40,7 @@ _Reading:_ Aymeric Mansoux et al., [‘Permacomputing Aesthetics: Potential and 
 ---
 
 <!-- it -->
-# Lunedì mattina
+# Monday Morning
 
 ## Chi fa manutenzione a un’interfaccia?
 

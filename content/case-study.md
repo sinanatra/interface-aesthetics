@@ -25,7 +25,7 @@ Only after tracing these relationships, decide what shape your answer should tak
 This graph traces the evolution of the terms "[mutual aid](https://books.google.com/ngrams/graph?content=mutual+aid&year_start=1950&year_end=2022&corpus=en&smoothing=3)" and "[self-care](https://books.google.com/ngrams/graph?content=self-care&year_start=1950&year_end=2022&corpus=en&smoothing=3)" in the literature from 1950 to the present day. "Mutual aid" has been in decline for decades, while "self-care" has kept rising, overtaking it around 1980: care shifts from the group to the individual, something each person manages alone, through apps, platforms and protocols. Audre Lorde had described caring for oneself as ["an act of political warfare"](https://www.are.na/block/4436850).
 
 <!-- it -->
-# Caso studio
+# Case Study
 
 ## Come si progettano interfacce che durano?
 

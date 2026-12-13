@@ -26,7 +26,7 @@ _TLDR:_ A generated answer drops its sources, a generated image points to nothin
 _Reading:_ Vinzenz Aubry, [‘In Defense of No Image’](https://vinzenzaubry.com/text/in-defense-of-no-image), 2024
 
 <!-- it -->
-# Risposte
+# Answers
 
 ## Perché fare qualcosa che si può generare in pochi secondi?
 

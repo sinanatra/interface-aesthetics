@@ -26,7 +26,7 @@ _Reading:_ Olia Lialina, [‘Turing Complete User’](http://contemporary-home-c
 
 
 <!-- it -->
-# Utenti
+# Users
 
 ## Chi è l’utente?
 

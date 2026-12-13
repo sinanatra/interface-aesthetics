@@ -40,7 +40,7 @@ _TLDR:_ A website can be tended and lived in, like a homepage or a shared spread
 _Reading:_ Laurel Schwulst, [‘My Website Is a Shifting House’](https://laurelschwulst.com/e/my-website-is-a-shifting-house/), 2018
 
 <!-- it -->
-# Giardini
+# Gardens
 
 ## Si può abitare un sito?
 

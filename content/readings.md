@@ -26,7 +26,7 @@ A selection of core texts discussed during the lessons and required for the exam
 - Eyal Weizman, Matthew Fuller, [_Investigative Aesthetics: Conflicts and Commons in the Politics of Truth_](https://attachments.are.na/43821297/84e2b77272ed574edb3e2889ce6d4cb2.pdf), Verso, 2021
 
 <!-- it -->
-# Letture
+# Readings
 
 <br>
 
@@ -40,7 +40,7 @@ Una selezione dei testi principali discussi durante le lezioni e richiesti per l
 - Johanna Drucker, [‘Humanities Approaches to Interface Theory’](https://attachments.are.na/23491749/923ae476dd101951b2b630d633621fea.pdf), _Culture Machine_, vol. 12, 2011
 - Alexander R. Galloway, [_The Interface Effect_](https://attachments.are.na/963061/8e0eb86eca872c2388940db6d787c0ac.pdf?1491480957), Polity, 2012
 - Valeria Graziano, Marcell Mars, Tomislav Medak, _Pirate Care: Acts Against the Criminalization of Solidarity_, Pluto Press, 2025
-- Joost Grootens, [_Blind Maps and Blue Dots: The Blurring of the Producer–User Divide in the Production of Visual Information_](https://attachments.are.na/21440971/7197dd5f9f5cfd44a5234ccb51f1750d.pdf), tesi di dottorato, Università di Leida, 2020
+- Joost Grootens, [_Blind Maps and Blue Dots: The Blurring of the Producer–User Divide in the Production of Visual Information_](https://attachments.are.na/21440971/7197dd5f9f5cfd44a5234ccb51f1750d.pdf), tesi di dottorato, Leiden University, 2020
 - Olia Lialina, [‘Once Again, The Doorknob’](https://contemporary-home-computing.org/affordance/), 2018
 - Olia Lialina, [‘Turing Complete User’](http://contemporary-home-computing.org/turing-complete-user/), 2012
 <!-- - Aymeric Mansoux et al., [‘Permacomputing Aesthetics’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf), 2023 -->
