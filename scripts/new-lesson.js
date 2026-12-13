@@ -12,4 +12,4 @@ const slug = title
 	.replace(/[^a-z0-9]+/g, '-')
 	.replace(/^-|-$/g, '');
 
-create('lessons', `${number}-${slug}`, `# ${title}\n`);
+create('lessons', `${number}-${slug}`, `<!-- en -->\n# ${title}\n\n<!-- it -->\n# ${title}\n`);

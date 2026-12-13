@@ -1,24 +1,24 @@
 <script>
   import { base } from "$app/paths";
-  import { SITE } from "$lib/content";
+  import { SITE, LANGS, inLang } from "$lib/content";
 
-  let { lessons, editions, path } = $props();
+  let { lang, lessons, editions, path } = $props();
 
+  const other = $derived(LANGS.find((l) => l !== lang));
+  const NAMES = { en: "English", it: "Italiano" };
   const links = [
     { slug: "readings", title: "Readings" },
     { slug: "case-study", title: "Case Study" },
     // { slug: "resources", title: "Resources" },
   ];
-
   const link = (slug) => ({
-    href: `${base}/${slug}`,
-    "aria-current": path === `/${slug}` ? "page" : undefined,
+    href: `${base}/${lang}/${slug}`,
+    "aria-current": path === `/${lang}/${slug}` ? "page" : undefined,
   });
 </script>
 
 <nav class="mb-line md:sticky md:top-[var(--space)] md:mb-0 md:self-start">
-  <a href="{base}/" class="mb-line block">{SITE}</a>
-
+  <a href="{base}/{lang}/" class="mb-line block">{SITE}</a>
   <ol class="mb-line">
     {#each lessons as lesson}
       <li>
@@ -29,13 +29,11 @@
       </li>
     {/each}
   </ol>
-
   <ul class="mb-line">
     {#each links as { slug, title }}
       <li><a {...link(slug)}>{title}</a></li>
     {/each}
   </ul>
-
   {#if editions.length}
     <p class="text-muted">Editions</p>
     <ul class="mb-line">
@@ -44,6 +42,13 @@
       {/each}
     </ul>
   {/if}
-
-  <a {...link("about")} aria-label="About">*</a>
+  <p class="flex gap-space">
+    <a {...link("about")} aria-label="About">*</a>
+    <a
+      href="{base}{inLang(path, other)}{path === `/${lang}` ? '/' : ''}"
+      hreflang={other}
+      lang={other}
+      aria-label={NAMES[other]}>{other.toUpperCase()}</a
+    >
+  </p>
 </nav>

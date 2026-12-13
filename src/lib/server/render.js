@@ -1,6 +1,6 @@
 import { Marked } from "marked";
 import { base } from "$app/paths";
-import { pages, titleOf, SITE, HOME, SITE_URL } from "$lib/content";
+import { pageIn, titleOf, SITE, HOME, SITE_URL, LANGS } from "$lib/content";
 import { imageSize } from "./image-size";
 
 const isExternal = (href) => /^https?:\/\//.test(href);
@@ -63,7 +63,8 @@ function figure({ href, title, text, size }, link) {
   return `<figure role="img" aria-label="${alt}"${style}><dither-dither src="${href}"${cors}${ratio}></dither-dither>${caption}</figure>`;
 }
 
-const marked = new Marked({
+// Internal links get the page's language: /readings → /it/readings.
+const markedFor = (lang) => new Marked({
   async: true,
   breaks: true,
   walkTokens(token) {
@@ -72,11 +73,12 @@ const marked = new Marked({
       token.type === "image"
         ? imageSize(token.href).then((size) => (token.size = size))
         : null;
-    if (
-      (token.type === "link" || token.type === "image") &&
-      token.href.startsWith("/")
-    ) {
+    if (token.type === "image" && token.href.startsWith("/")) {
       token.href = base + token.href;
+    }
+    if (token.type === "link" && /^\/(?!\/)/.test(token.href)) {
+      const local = /^\/(en|it)(\/|$)/.test(token.href);
+      token.href = base + (local ? "" : `/${lang}`) + token.href;
     }
     return pending;
   },
@@ -137,16 +139,19 @@ const coverOf = (md) =>
     .map((m) => m[1])
     .find((href) => isExternal(href) && !/\.(mp4|webm|mov)\b/.test(href));
 
-export async function getPage(slug) {
-  const md = pages[slug];
+const parsers = Object.fromEntries(LANGS.map((l) => [l, markedFor(l)]));
+
+export async function getPage(slug, lang) {
+  const md = pageIn(slug, lang);
   if (md === undefined) return null;
   const title = titleOf(md);
   return {
     slug,
+    lang,
     title,
     headTitle: slug === HOME ? SITE : `${title} * ${SITE}`,
     description: describe(md),
     cover: (slug !== HOME && coverOf(md)) || `${SITE_URL}${base}/cover.png`,
-    html: await marked.parse(md),
+    html: await parsers[lang].parse(md),
   };
 }
