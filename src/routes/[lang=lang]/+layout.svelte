@@ -4,6 +4,7 @@
   import Wires from "$lib/components/Wires.svelte";
   import Nav from "$lib/components/Nav.svelte";
   import Footer from "$lib/components/Footer.svelte";
+  import LangSwitch from "$lib/components/LangSwitch.svelte";
 
   let { data, children } = $props();
 
@@ -20,7 +21,8 @@
 
 <div class="min-h-screen bg-paper font-serif text-ink">
   {#if path === `/${data.lang}`}<Wires />{/if}
-  <div class="grid p-space md:page-grid min-h-[90dvh]">
+  <div class="relative grid p-space md:page-grid min-h-[90dvh]">
+    <LangSwitch lang={data.lang} {path} />
     <Nav lang={data.lang} lessons={data.lessons} editions={data.editions} {path} />
     <main use:dither>
       {@render children()}

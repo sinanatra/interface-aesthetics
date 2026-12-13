@@ -246,8 +246,8 @@
     >
       scroll down
     </p>
-    <p class="absolute right-2 bottom-2 z-10 text-small">
+    <!-- <p class="absolute right-2 bottom-2 z-10 text-small">
       Wires are used to make connections
-    </p>
+    </p> -->
   </div>
 </section>
