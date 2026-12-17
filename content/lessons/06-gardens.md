@@ -21,7 +21,7 @@ Before social media, people built their own pages and the web resembled them. Ge
 
 ## Spreadsheets
 
-Almost everyone knows how to read and fill in a spreadsheet. Rows and columns provide a structure; people fill them in, make notes, colour them and keep them organised. The structure is a simple text file that any programme can open (Guillaume Plique wrote a [love letter](https://medialab.sciencespo.fr/en/news/a-love-letter-to-the-csv-format) to it). These grids can contain [drawings](https://docs.google.com/spreadsheets/d/17JTNoOGFI0PXPpUVsDCHnq_76B38mv-bc6U64mp6Vt0/edit?usp=sharing), [publications](https://docs.google.com/spreadsheets/d/1ulWL11fkAagmib_Bgb2NOEIJhqcmT4U866RjllE4ckA/edit#gid=766678385) and [indexes](https://docs.google.com/spreadsheets/d/1ZojSsSn8EnCyU9Knjb8JBYU4vkUKxpyGySq2WzDuNIY/edit?gid=891834841#gid=891834841). A simple format, yet open to interpretation. My own site is a spreadsheet. The spreadsheet becomes data. Lev Manovich described the database and narrative as natural enemies. In the spreadsheet, they share the same cells.
+Almost everyone knows how to read and fill in a spreadsheet. Rows and columns provide a structure; people fill them in, make notes, colour them and keep them organised. The structure is a simple text file that any programme can open (Guillaume Plique wrote a [love letter](https://medialab.sciencespo.fr/en/news/a-love-letter-to-the-csv-format) to it). These grids can contain [drawings](https://docs.google.com/spreadsheets/d/17JTNoOGFI0PXPpUVsDCHnq_76B38mv-bc6U64mp6Vt0/edit?usp=sharing), [publications](https://docs.google.com/spreadsheets/d/1ulWL11fkAagmib_Bgb2NOEIJhqcmT4U866RjllE4ckA/edit#gid=766678385) and [indexes](https://docs.google.com/spreadsheets/d/1ZojSsSn8EnCyU9Knjb8JBYU4vkUKxpyGySq2WzDuNIY/edit?gid=891834841#gid=891834841). A simple format, yet open to interpretation (my own site is a spreadsheet). The spreadsheet becomes data. Lev Manovich described the database and narrative as natural enemies. In the spreadsheet, they share the same cells.
 
 ## Coming back
 
@@ -32,11 +32,12 @@ In 2008 Moniker, called this [Conditional Design](https://conditionaldesign.org/
 
 ## Language
 
-As [_HTML Energy_](https://html.energy/) reminds us, anyone who wants to publish on the web can write in HTML, and what is written by hand can be easily read, edited and preserved. Alternative text is what a screen reader reads in place of an image, and [_Alt Text as Poetry_](https://alt-text-as-poetry.net/) treats it as writing, not as a chore: words chosen by someone who looked.
+As [_HTML Energy_](https://html.energy/) reminds us, anyone who wants to publish on the web can write in HTML, and what is written by hand can be easily read, edited and preserved. 
+[Motherfucking website](http://motherfuckingwebsite.com/), reflects on the fact that default html has everything to be read on any device. Alternative text is what a screen reader reads in place of an image, and [_Alt Text as Poetry_](https://alt-text-as-poetry.net/) treats it as poetry.
 
 <br>
 
-_TLDR:_ A website can be tended and lived in, like a homepage or a shared spreadsheet.
+_tl;dr:_ A website can be tended and lived in, like a homepage or a shared spreadsheet.
 _Reading:_ Laurel Schwulst, [‘My Website Is a Shifting House’](https://laurelschwulst.com/e/my-website-is-a-shifting-house/), 2018
 
 <!-- it -->
@@ -62,7 +63,7 @@ Prima dei social, le persone costruivano le proprie pagine e il web somigliava a
 
 ## Fogli di calcolo
 
-Quasi tutti sanno leggere e compilare un foglio di calcolo. Righe e colonne danno una struttura; le persone le riempiono, prendono appunti, le colorano e le tengono in ordine. La struttura è un semplice file di testo che qualsiasi programma può aprire (Guillaume Plique gli ha scritto una [lettera d’amore](https://medialab.sciencespo.fr/en/news/a-love-letter-to-the-csv-format)). Queste griglie possono contenere [disegni](https://docs.google.com/spreadsheets/d/17JTNoOGFI0PXPpUVsDCHnq_76B38mv-bc6U64mp6Vt0/edit?usp=sharing), [pubblicazioni](https://docs.google.com/spreadsheets/d/1ulWL11fkAagmib_Bgb2NOEIJhqcmT4U866RjllE4ckA/edit#gid=766678385) e [indici](https://docs.google.com/spreadsheets/d/1ZojSsSn8EnCyU9Knjb8JBYU4vkUKxpyGySq2WzDuNIY/edit?gid=891834841#gid=891834841). Un formato semplice, eppure aperto all’interpretazione. Il mio sito è un foglio di calcolo. Il foglio di calcolo diventa dati. Lev Manovich descriveva database e narrazione come nemici naturali. Nel foglio di calcolo condividono le stesse celle.
+Quasi tutti sanno leggere e compilare un foglio di calcolo. Righe e colonne danno una struttura; le persone le riempiono, prendono appunti, le colorano e le tengono in ordine. La struttura è un semplice file di testo che qualsiasi programma può aprire (Guillaume Plique gli ha scritto una [lettera d’amore](https://medialab.sciencespo.fr/en/news/a-love-letter-to-the-csv-format)). Queste griglie possono contenere [disegni](https://docs.google.com/spreadsheets/d/17JTNoOGFI0PXPpUVsDCHnq_76B38mv-bc6U64mp6Vt0/edit?usp=sharing), [pubblicazioni](https://docs.google.com/spreadsheets/d/1ulWL11fkAagmib_Bgb2NOEIJhqcmT4U866RjllE4ckA/edit#gid=766678385) e [indici](https://docs.google.com/spreadsheets/d/1ZojSsSn8EnCyU9Knjb8JBYU4vkUKxpyGySq2WzDuNIY/edit?gid=891834841#gid=891834841). Un formato semplice, eppure aperto all’interpretazione (Il mio sito è un foglio di calcolo). Il foglio di calcolo diventa dati. Lev Manovich descriveva database e narrazione come nemici naturali. Nel foglio di calcolo condividono le stesse celle.
 
 ## Tornare
 
@@ -73,9 +74,10 @@ Nel 2008 Moniker l’ha chiamato [Conditional Design](https://conditionaldesign.
 
 ## Linguaggio
 
-Come ci ricorda [_HTML Energy_](https://html.energy/), chiunque voglia pubblicare sul web può scrivere in HTML, e quello che è scritto a mano si può leggere, modificare e conservare facilmente. Il testo alternativo è quello che un lettore di schermo legge al posto di un’immagine, e [_Alt Text as Poetry_](https://alt-text-as-poetry.net/) lo tratta come scrittura, non come un compito: parole scelte da qualcuno che ha guardato.
+Come ci ricorda [_HTML Energy_](https://html.energy/), chiunque voglia pubblicare sul web può scrivere in HTML, e quello che è scritto a mano si può leggere, modificare e conservare facilmente. 
+[Motherfucking website](http://motherfuckingwebsite.com/), riflette sul fatto l'html base ha tutto per essere letto su qualsiasi dispositivo. L'_alt text_ è quello che un lettore di schermo legge al posto di un’immagine, e [_Alt Text as Poetry_](https://alt-text-as-poetry.net/) lo tratta come poesia .
 
 <br>
 
-_TLDR:_ Un sito si può curare e abitare, come una homepage o un foglio di calcolo condiviso.
+_tl;dr:_ Un sito si può curare e abitare, come una homepage o un foglio di calcolo condiviso.
 _Lettura:_ Laurel Schwulst, [‘My Website Is a Shifting House’](https://laurelschwulst.com/e/my-website-is-a-shifting-house/), 2018

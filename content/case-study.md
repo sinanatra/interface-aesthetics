@@ -10,7 +10,7 @@ Platforms and interfaces often depend on just a few people, on funding that runs
 
 In Bologna, alongside therapy, there are many activities that can help those going through a difficult time, ranging from sport to cultural programmes. In the field of mental health, these are referred to as ‘social psychiatry’ practices and are sometimes prescribed as part of a treatment programme. They are usually recommended by a professional, and each professional is familiar with only a fraction of them. Two people with the same need may be directed in very different directions, depending on the service and the person they happen to meet.
 The city has a [map of community resources](https://sitmappe.comune.bologna.it/RisorseSociali/). Services draw on other directories or create their own, and these are almost always compiled by those providing support, not by those seeking it. [Pirate Care](https://pirate.care/), on the other hand, focuses on horizontal knowledge, what people learn from one another.
-This is the common starting point for your course project. Before planning anything, start with what already exists and the points where the system breaks down: map out who is looking for these services, who prescribes or recommends them, who is aware of them and who provides them.
+This is the common starting point for the project. Before planning anything, start with what already exists and the points where the system breaks down: map out who is looking for these services, who prescribes or recommends them, who is aware of them and who provides them.
 
 Only after tracing these relationships, decide what shape your answer should take:
 
@@ -36,9 +36,9 @@ Piattaforme e interfacce spesso dipendono da poche persone, da finanziamenti che
 
 A Bologna, accanto alla terapia, ci sono molte attività che possono aiutare chi attraversa un momento difficile, dallo sport alle proposte culturali. Nel campo della salute mentale si parla di pratiche di ‘psichiatria sociale’, e a volte vengono prescritte come parte di un percorso di cura. Di solito le consiglia un professionista, e ogni professionista ne conosce solo una parte. Due persone con lo stesso bisogno possono essere indirizzate in direzioni molto diverse, a seconda del servizio e della persona che incontrano.
 La città ha una [mappa delle risorse sociali](https://sitmappe.comune.bologna.it/RisorseSociali/). I servizi attingono ad altri elenchi o ne creano di propri, e sono quasi sempre compilati da chi offre supporto, non da chi lo cerca. [Pirate Care](https://pirate.care/), invece, si concentra sul sapere orizzontale, quello che le persone imparano le une dalle altre.
-Questo è il punto di partenza comune per il vostro progetto del corso. Prima di progettare qualsiasi cosa, partite da quello che esiste già e dai punti in cui il sistema si inceppa: mappate chi cerca questi servizi, chi li prescrive o li consiglia, chi li conosce e chi li offre.
+Questo è il punto di partenza comune per il progetto del corso. Prima di progettare qualsiasi cosa, si parte da quello che esiste già e dai punti in cui il sistema si inceppa: si mappa chi cerca questi servizi, chi li prescrive o li consiglia, chi li conosce e chi li offre.
 
-Solo dopo aver tracciato queste relazioni, decidete che forma dare alla vostra risposta:
+Solo dopo aver tracciato queste relazioni, su decude che forma dare:
 
 - _Categorie e linguaggio:_ Come vengono chiamate e raggruppate le attività, e chi resta fuori da quelle parole?
 - _Mezzo:_ Funziona meglio come foglio di carta, numero di telefono, dataset, oggetto, pagina web o qualcos’altro?

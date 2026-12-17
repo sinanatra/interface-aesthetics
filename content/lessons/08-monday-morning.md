@@ -34,7 +34,7 @@ In November 2025, Anthropic, the company that developed the Claude models, [comm
 
 <br>
 
-_TLDR:_ An interface lasts if someone looks after it, and if it asks for little.
+_tl;dr:_ An interface lasts if someone looks after it, and if it asks for little.
 _Reading:_ Aymeric Mansoux et al., [‘Permacomputing Aesthetics: Potential and Limits of Constraints in Computational Art, Design and Culture’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf), 2023
 
 ---
@@ -75,7 +75,5 @@ Nel novembre 2025 Anthropic, l’azienda che sviluppa i modelli Claude, si è [i
 
 <br>
 
-_TLDR:_ Un’interfaccia dura se qualcuno se ne prende cura, e se chiede poco.
+_tl;dr:_ Un’interfaccia dura se qualcuno se ne prende cura, e se chiede poco.
 _Lettura:_ Aymeric Mansoux et al., [‘Permacomputing Aesthetics: Potential and Limits of Constraints in Computational Art, Design and Culture’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf), 2023
-
----
