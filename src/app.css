@@ -7,11 +7,12 @@
   --color-pink: #ffe6f5;
   --color-ink: #111111;
   --color-muted: #a0a0a0;
+  --spacing-space: 1ch;
+  --spacing-half: 0.5ch;
 }
 
 @layer base {
   :root {
-    --space: 1ch;
     --fs: 22px;
     --lh: 26px;
     --fs-small: 14px;
@@ -62,14 +63,6 @@
   line-height: var(--lh-small);
 }
 
-@utility p-space {
-  padding: var(--space);
-}
-
-@utility gap-space {
-  gap: calc(var(--space) / 2);
-}
-
 @utility mb-line {
   margin-bottom: var(--lh);
 }
@@ -114,9 +107,8 @@
       font-style: italic;
     }
 
-    /* vertical rhythm */
     > * + * {
-      margin-top: var(--space);
+      margin-top: var(--spacing-space);
     }
 
     > br {
@@ -124,7 +116,7 @@
     }
 
     > br + * {
-      margin-top: calc(var(--lh) + var(--space));
+      margin-top: calc(var(--lh) + var(--spacing-space));
     }
 
     > br + p:last-child {
@@ -138,7 +130,7 @@
     }
 
     > h1 + h2 + :not(h2) {
-      margin-top: var(--space);
+      margin-top: var(--spacing-space);
     }
 
     .indent {
@@ -150,9 +142,7 @@
       display: none;
     }
 
-    /* lists */
     :is(ol, ul) {
-      /* max-width: 640px; */
       padding: 0;
       list-style: none;
 
@@ -160,7 +150,7 @@
         position: relative;
 
         + li {
-          margin-top: calc(var(--space) / 2);
+          margin-top: var(--spacing-half);
         }
 
         &::before {
@@ -193,10 +183,9 @@
       content: "*";
     }
 
-    /* quotes */
     blockquote {
       max-width: 640px;
-      padding: var(--space) 0 var(--space) 2em;
+      padding: var(--spacing-space) 0 var(--spacing-space) 2em;
       font-style: italic;
       hyphens: none;
 
@@ -205,7 +194,7 @@
       }
 
       > footer {
-        margin-top: calc(var(--space) / 4);
+        margin-top: calc(var(--spacing-space) / 4);
         font-style: normal;
         font-size: var(--fs-small);
         line-height: var(--lh-small);
@@ -217,12 +206,11 @@
       }
     }
 
-    /* media */
     .images {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
       align-items: start;
-      gap: var(--space);
+      gap: var(--spacing-space);
 
       > figure {
         min-width: 0;
@@ -230,7 +218,7 @@
     }
 
     figcaption {
-      margin-top: calc(var(--space) / 2);
+      margin-top: var(--spacing-half);
       font-size: var(--fs-small);
       line-height: var(--lh-small);
       color: var(--color-muted);
@@ -244,7 +232,7 @@
 
     .graph {
       @media (width >= 48rem) {
-        width: min(calc(100vw - 16rem - 4 * var(--space)), 1665px);
+        width: min(calc(100vw - 16rem - 4 * var(--spacing-space)), 1665px);
       }
 
       * {

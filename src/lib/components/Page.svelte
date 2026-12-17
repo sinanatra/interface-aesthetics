@@ -22,6 +22,6 @@
   <meta property="og:image" content={data.page.cover} />
 </svelte:head>
 
-<article class={["md", data.home && "[&>h1:first-child]:hidden"]}>
+<article class="md">
   {@html data.page.html}
 </article>

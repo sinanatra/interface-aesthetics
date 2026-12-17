@@ -1,5 +1,5 @@
 <footer class="bg-pink mt-8 px-4 py-2 text-sm">
-  <div class="max-w-[30rem]">
+  <div class="max-w-120">
     <p>November 2026</p>
     <p>
       A living syllabus by <a

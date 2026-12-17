@@ -7,7 +7,6 @@
   const links = [
     { slug: "readings", title: "Readings" },
     { slug: "case-study", title: "Case Study" },
-    // { slug: "resources", title: "Resources" },
   ];
   const link = (slug) => ({
     href: `${base}/${lang}/${slug}`,
@@ -15,13 +14,13 @@
   });
 </script>
 
-<nav class="mb-line md:sticky md:top-[var(--space)] md:mb-0 md:self-start">
+<nav class="mb-line md:sticky md:top-space md:mb-0 md:self-start">
   <a href="{base}/{lang}/" class="mb-line block w-fit">{SITE}</a>
   <ol class="mb-line">
     {#each lessons as lesson}
       <li>
-        <a {...link(lesson.slug)} class="flex gap-space">
-          <span class="pt-[3px] text-small text-muted">{lesson.number}</span>
+        <a {...link(lesson.slug)} class="flex items-baseline gap-half">
+          <span class="text-small text-muted">{lesson.number}</span>
           <span>{lesson.title}</span>
         </a>
       </li>

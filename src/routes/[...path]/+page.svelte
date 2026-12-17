@@ -22,7 +22,6 @@
 
 <svelte:head>
   <title>{SITE}</title>
-  <!-- <meta name="robots" content="noindex" /> -->
   {#each LANGS as lang}
     <link rel="alternate" hreflang={lang} href={absolute(lang)} />
   {/each}

@@ -8,5 +8,5 @@ export const trailingSlash = "always";
 export const entries = () => LANGS.map((lang) => ({ lang }));
 
 export async function load({ params }) {
-  return { page: await getPage(HOME, params.lang), home: true };
+  return { page: await getPage(HOME, params.lang) };
 }

@@ -14,6 +14,6 @@
   data-sveltekit-noscroll
   lang={other}
   aria-label={NAMES[other]}
-  class="absolute top-[var(--space)] right-[var(--space)] z-20"
+  class="absolute top-space right-space z-20"
   >{other.toUpperCase()}</a
 >
