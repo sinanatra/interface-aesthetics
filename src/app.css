@@ -9,6 +9,7 @@
   --color-muted: #a0a0a0;
   --spacing-space: 1ch;
   --spacing-half: 0.5ch;
+  --shadow-up: 0 -1px 10px 0 rgb(0 0 0 / 0.05);
 }
 
 @layer base {
