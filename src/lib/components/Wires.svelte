@@ -85,7 +85,8 @@
 
 <style>
   section {
-    height: 220vh;
+    height: 400vh;
+    margin-bottom: -100vh;
   }
 
   .drawing > :global(svg) {

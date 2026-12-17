@@ -21,7 +21,7 @@
 
 <div class="min-h-screen bg-paper font-serif text-ink">
   {#if path === `/${data.lang}`}<Wires />{/if}
-  <div class="relative grid p-space md:page-grid min-h-dvh">
+  <div class="relative grid bg-paper p-space md:page-grid min-h-dvh">
     <LangSwitch lang={data.lang} {path} />
     <Nav lang={data.lang} lessons={data.lessons} editions={data.editions} {path} />
     <main use:dither>
