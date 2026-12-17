@@ -34,7 +34,7 @@
       }
 
       .st3 {
-        fill: #ffe6f5;
+        fill: var(--color-pink);
       }
 
       .st6 {
