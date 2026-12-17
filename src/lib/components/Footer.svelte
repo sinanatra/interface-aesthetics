@@ -2,7 +2,7 @@
   <div class="max-w-120">
     <p>November 2026</p>
     <p>
-      A living syllabus by <a
+      A syllabus by <a
         href="https://giacomo.website"
         target="_blank"
         rel="noopener noreferrer">Giacomo Nanni</a
