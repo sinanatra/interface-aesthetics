@@ -1,4 +1,5 @@
 <!-- en -->
+
 # Monday Morning
 
 ## Who maintains an interface?
@@ -24,7 +25,7 @@ A link is a promise that something will still be there tomorrow. Tim Berners-Lee
 
 ## Energy
 
-Every page consumes energy, both for hosting and for the data it loads. The computer seems to have disappeared from our desks, but as Olia Lialina observed in [‘Where Did the Computer Go?’](http://contemporary-home-computing.org/where-did-the-computer-go/), it has simply moved into data centers. The Low-tech Magazine website runs on solar power and goes offline when there isn't enough sunlight. Its limitations are visible and are part of its design. In [‘Every Internet page emits CO2’](https://norma.pages.dev/en/log/every-internet-page-emits-co2) (2018), the Italian study Norma analyzed websites claiming to have a low environmental impact and found that these claims did not hold up. Sustainable design must be measured, not simply declared. [Permacomputing](https://permacomputing.net/) designs with limited resources and long-term use in mind, and [‘Permacomputing Aesthetics’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf) explores how this is put into practice. The [dithered images](https://thometnanni.github.io/dither-dither/) on this website serve as a subtle reminder.
+Every page consumes energy, both for hosting and for the data it loads. The computer seems to have disappeared from our desks, but as Olia Lialina observed in [‘Where Did the Computer Go?’](http://contemporary-home-computing.org/where-did-the-computer-go/), it has simply moved into data centers. The Low-tech Magazine website runs on solar power and goes offline when there isn't enough sunlight. Its limitations are visible and are part of its design. In [‘Every Internet page emits CO2’](https://norma.pages.dev/en/log/every-internet-page-emits-co2) (2018), the Italian study Norma analyzed websites claiming to have a low environmental impact and found that these claims did not hold up. Sustainable design must be measured, not simply declared. [Permacomputing](https://permacomputing.net/) designs with limited resources and long-term use in mind, and [‘Permacomputing Aesthetics’](https://attachments.are.na/52748405/17e7d866ac73f29b37f0094cd2d42acf.pdf) explores how this is put into practice ([128KB](https://128kb.eu/) is a platform for creative coding within limits). The [dithered images](https://thometnanni.github.io/dither-dither/) on this website serve as a subtle reminder.
 
 ## Caring for models
 
@@ -40,6 +41,7 @@ _Reading:_ Aymeric Mansoux et al., [‘Permacomputing Aesthetics: Potential and 
 ---
 
 <!-- it -->
+
 # Monday Morning
 
 ## Chi fa manutenzione a un’interfaccia?
