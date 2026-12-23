@@ -51,12 +51,12 @@ Ogni lezione prevede l’analisi di alcuni casi studio, la lettura critica di te
 
 ## Progetto e valutazione
 
-Il progetto si svolge individualmente o in piccoli gruppi: dovrete progettare un’_interfaccia a bassa soglia_ a partire dal [caso studio](/case-study).
+Il progetto si svolge individualmente o in piccoli gruppi: si progetta un’_interfaccia a bassa soglia_ a partire dal [caso studio](/case-study).
 
-Per la valutazione dovrete consegnare:
+Per la valutazione é richiesto:
 
 1.  Il progetto;
-2.  Un saggio critico individuale (1.000–1.500 parole, in italiano o in inglese) che analizzi la vostra proposta e il problema che affronta alla luce delle letture del corso;
+2.  Un saggio critico individuale (1.000–1.500 parole, in italiano o in inglese) che analizzi la proposta e il problema che affronta alla luce delle letture del corso;
 3.  Una discussione delle [letture](/readings).
 
 La valutazione tiene conto della profondità dell’analisi, della costanza durante le revisioni, del modo in cui applicate i materiali del corso e di quanto la vostra proposta sia accessibile, sostenibile e riproducibile.
