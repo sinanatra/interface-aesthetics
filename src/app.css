@@ -26,7 +26,6 @@
 
     @media (prefers-color-scheme: dark) {
       --color-paper: #121212;
-      --color-cover: #2a2a2a;
       --color-pink: #342b33;
       --color-ink: #6c6c6c;
       --color-muted: #777777;
